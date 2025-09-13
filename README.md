@@ -175,7 +175,7 @@ This project is open for feedback and improvements. To contribute:
 
 This project is developed for academic and research purposes. Please contact for commercial use considerations.
 
-## 👨‍💻 Author: Md Tanvir Hasan**
+## 👨‍💻 Author: Md Tanvir Hasan
 - GitHub: [@tanvirhasan010](https://github.com/tanvirhasan010)
 
 
